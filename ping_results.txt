@@ -1,0 +1,15 @@
+PING 192.168.56.101 (192.168.56.101) 56(84) bytes of data.
+64 bytes from 192.168.56.101: icmp_seq=1 ttl=64 time=7.98 ms
+64 bytes from 192.168.56.101: icmp_seq=2 ttl=64 time=2.80 ms
+64 bytes from 192.168.56.101: icmp_seq=3 ttl=64 time=3.62 ms
+64 bytes from 192.168.56.101: icmp_seq=4 ttl=64 time=2.60 ms
+64 bytes from 192.168.56.101: icmp_seq=5 ttl=64 time=1.56 ms
+64 bytes from 192.168.56.101: icmp_seq=6 ttl=64 time=3.77 ms
+64 bytes from 192.168.56.101: icmp_seq=7 ttl=64 time=1.61 ms
+64 bytes from 192.168.56.101: icmp_seq=8 ttl=64 time=1.99 ms
+64 bytes from 192.168.56.101: icmp_seq=9 ttl=64 time=2.23 ms
+64 bytes from 192.168.56.101: icmp_seq=10 ttl=64 time=2.09 ms
+
+--- 192.168.56.101 ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9393ms
+rtt min/avg/max/mdev = 1.555/3.023/7.981/1.800 ms
